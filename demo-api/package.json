@@ -1,0 +1,16 @@
+{
+  "name": "demo-api",
+  "version": "1.0.0",
+  "description": "Simple target API for testing the API Gateway. Returns mock data for users, products, and orders.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
